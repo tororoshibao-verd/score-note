@@ -1,0 +1,93 @@
+[
+  {
+    "competition": "天皇杯",
+    "round": "ラウンド16",
+    "date": "2026-12-09",
+    "home": "FC町田ゼルビア",
+    "away": "東京ヴェルディ",
+    "home_score": 3,
+    "away_score": 2,
+    "stats": {
+      "シュート": "13 – 11",
+      "GK": "7 – 9",
+      "CK": "6 – 3",
+      "直接FK": "9 – 7",
+      "間接FK": "1 – 4",
+      "PK": "0 – 0"
+    },
+    "source": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m77.pdf"
+  },
+  {
+    "competition": "天皇杯",
+    "round": "3回戦",
+    "date": "2026-10-07",
+    "home": "ガイナーレ鳥取",
+    "away": "東京ヴェルディ",
+    "home_score": 0,
+    "away_score": 0,
+    "penalties": "3 – 4",
+    "stats": {
+      "シュート": "3 – 13",
+      "GK": "16 – 4",
+      "CK": "3 – 8",
+      "直接FK": "12 – 8",
+      "間接FK": "0 – 3",
+      "PK": "0 – 0"
+    },
+    "source": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m58.pdf"
+  },
+  {
+    "competition": "ルヴァンカップ",
+    "round": "2回戦",
+    "date": "2026-09-29",
+    "home": "サガン鳥栖",
+    "away": "東京ヴェルディ",
+    "home_score": 2,
+    "away_score": 1,
+    "stats": {
+      "シュート": "16 – 12",
+      "GK": "9 – 9",
+      "CK": "4 – 7",
+      "FK": "15 – 19",
+      "オフサイド": "1 – 4",
+      "PK": "0 – 0"
+    },
+    "source": "https://www.verdy.co.jp/match/info/2026092912/result"
+  },
+  {
+    "competition": "ルヴァンカップ",
+    "round": "1回戦",
+    "date": "2026-09-09",
+    "home": "レイラック滋賀FC",
+    "away": "東京ヴェルディ",
+    "home_score": 0,
+    "away_score": 1,
+    "stats": {
+      "シュート": "5 – 12",
+      "GK": "10 – 7",
+      "CK": "5 – 7",
+      "FK": "11 – 15",
+      "オフサイド": "1 – 0",
+      "PK": "0 – 0"
+    },
+    "source": "https://www.verdy.co.jp/match/info/2026090904/result"
+  },
+  {
+    "competition": "天皇杯",
+    "round": "2回戦",
+    "date": "2026-08-26",
+    "home": "東京ヴェルディ",
+    "away": "ザスパ群馬",
+    "home_score": 4,
+    "away_score": 1,
+    "stats": {
+      "シュート": "16 – 5",
+      "GK": "9 – 15",
+      "CK": "5 – 3",
+      "直接FK": "11 – 6",
+      "間接FK": "0 – 0",
+      "PK": "1 – 0"
+    },
+    "source": "https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m28.pdf"
+  }
+]
